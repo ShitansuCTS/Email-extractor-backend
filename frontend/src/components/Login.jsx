@@ -2,7 +2,9 @@ import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './Login.css';
 
-const baseUrl="https://babluprajapati3019-emailextractortool.hf.space"
+// const baseUrl="https://babluprajapati3019-emailextractortool.hf.space"
+const baseUrl = process.env.REACT_APP_PYTHON_SERVER_ADDRESS;
+
 
 function Login() {
   const [isLogin, setIsLogin] = useState(true);

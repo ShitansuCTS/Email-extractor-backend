@@ -4,7 +4,9 @@ import Navbar from './Navbar';
 
 import './Extractor.css';
 
-const baseUrl="https://babluprajapati3019-emailextractortool.hf.space"
+// const baseUrl="https://babluprajapati3019-emailextractortool.hf.space"
+const baseUrl = process.env.REACT_APP_PYTHON_SERVER_ADDRESS;
+
 
 function Extractor() {
   const [file, setFile] = useState(null);
